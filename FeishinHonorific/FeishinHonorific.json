@@ -1,0 +1,13 @@
+{
+  "Author": "goober",
+  "Name": "Feishin Honorific",
+  "Punchline": "Show the song you're playing in Feishin as your Honorific title.",
+  "Description": "Connects to Feishin's Remote Control server and sets your character title through Honorific while music plays.\nRequires Honorific and Feishin's Remote Control server to be enabled.\n/feishin - open settings\n/feishin on|off|toggle - enable or disable the title",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "music",
+    "honorific",
+    "feishin",
+    "title"
+  ]
+}
