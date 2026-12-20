@@ -3,8 +3,6 @@
 shows the song you're playing in [Feishin](https://github.com/jeffvli/feishin) as your
 [Honorific](https://github.com/Caraxi/Honorific) title.
 
-![icon](Data/icon.png)
-
 ## what it does
 
 - puts the song in your title while music plays
