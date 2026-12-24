@@ -59,8 +59,22 @@ public sealed class Plugin : IDalamudPlugin
         source.Dispose();
     }
 
+#if DEBUG
+    /// <summary>for ui-sweep: "debug pages" writes every page and its window to the log, "debug page name" opens one, "debug page none" closes them</summary>
+    private bool DebugPage(string args)
+    {
+        if (args == "debug pages") Log.Information("ui-pages {\"Settings\":\"FeishinHonorificConfig\"}");
+        else if (args.StartsWith("debug page ", System.StringComparison.Ordinal)) configWindow.IsOpen = args != "debug page none";
+        else return false;
+        return true;
+    }
+#endif
+
     private void OnCommand(string command, string args)
     {
+#if DEBUG
+        if (DebugPage(args.Trim())) return;
+#endif
         bool? enable = args.Trim().ToLowerInvariant() switch
         {
             "on" => true,

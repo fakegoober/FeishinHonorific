@@ -37,6 +37,8 @@ public class ConfigWindow : Window
     {
         Size = new Vector2(420, 0);
         SizeCondition = ImGuiCond.FirstUseEver;
+        // the presets and icon rows need this width
+        SizeConstraints = new WindowSizeConstraints { MinimumSize = new Vector2(400, 300), MaximumSize = new Vector2(float.MaxValue) };
         this.config = config;
         this.source = source;
         this.updater = updater;
